@@ -1,0 +1,5 @@
+# Compiled Java files and IntelliJ IDEA local configuration
+*.class
+out/
+.idea/
+*.iml
